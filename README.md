@@ -4,6 +4,20 @@ An AI-powered career recommendation and skill-gap analysis application that help
 
 Built with **Python, FastAPI, SQLite, NLP, Pandas, Streamlit, and Google Gemini**.
 
+## Application Screenshots
+
+### 1. Career Analytics Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Resume Analyzer
+![Resume Analyzer](screenshots/resume_analyzer.png)
+
+### 3. Job Recommendations
+![Job Recommendations](screenshots/job_recommendations.png)
+
+### 4. AI Career Assistant
+![AI Assistant](screenshots/ai_assistant.png)
+
 ## Features
 
 - **Resume analysis:** Extract text and identify relevant skills from uploaded PDF resumes.
