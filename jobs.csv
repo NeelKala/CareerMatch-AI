@@ -1,0 +1,10 @@
+
+id,title,company,skills,location,domain
+1,Data Analyst Intern,ABC Technologies,Python|SQL|Excel|Power BI,Pune,Data Analytics
+2,AI Engineer Intern,XYZ AI,Python|Machine Learning|NLP|LLM,Bangalore,AI/ML
+3,Financial Analyst Intern,FinTech Solutions,Excel|Finance|Python|SQL,Pune,Finance
+4,Backend Developer Intern,Tech Solutions,Python|FastAPI|SQL|Docker,Gurgaon,Software Engineering
+5,Data Science Intern,DataTech,Python|Pandas|SQL|Machine Learning,Bangalore,AI/ML
+6,Business Analyst Intern,BusinessTech,SQL|Excel|Finance|Pandas|Power BI,Pune,Data Analytics
+1,Data Analyst Intern,ABC Technologies,Python|SQL|Excel|Power BI,Pune,Data Analytics
+7,Research Intern,ResearchTech,,Mumbai,Research
